@@ -30,7 +30,7 @@ a{color:var(--link)}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
 header .in{display:flex;align-items:center;gap:26px;min-height:72px}
 .logo{font:600 19px/1.2 "JetBrains Mono",monospace;letter-spacing:-.05em;color:var(--ink);text-decoration:none;margin-right:auto}
-header .logo small{display:block;font:400 14px/1.3 Manrope,sans-serif;letter-spacing:0;color:var(--mute)}
+.logo small{display:block;font:400 14px/1.3 Manrope,sans-serif;letter-spacing:0;color:var(--mute)}
 nav{display:flex;gap:24px}nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0}nav a:hover{color:var(--link)}
 header .btn{min-height:44px;padding:0 18px;font-size:15px}
 .hero{padding-block:clamp(36px,5vw,72px)}
@@ -84,7 +84,7 @@ header .btn{min-height:44px;padding:0 18px;font-size:15px}
 summary{cursor:pointer;font-weight:800;font-size:18px;padding:20px 40px 20px 0;position:relative;list-style:none}summary::-webkit-details-marker{display:none}
 summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:28px;line-height:1.5;color:var(--link)}details[open] summary::after{content:"−"}
 details p{color:var(--mute);padding-bottom:22px;max-width:68ch}
-footer{background:#0d1230;color:#fff;padding:40px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center}footer a{color:#fff;padding:8px 0}footer .logo{color:#fff}
+footer{background:#0d1230;color:#fff;padding:40px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center}footer a{color:#fff;padding:8px 0}footer .logo{color:#fff}footer .logo small{color:#aeb5da}
 @media(max-width:960px){nav{display:none}.weeks,.path{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.hero .in,.fear .in,.people .in,.now .top,.now ol,.first .in,.tools,.theme .open,.why,.both,.rows,.two,.calm .in,.about .in,.join .in{grid-template-columns:minmax(0,1fr)}.phone{padding:18px}}
 @media(max-width:520px){.weeks,.path{grid-template-columns:minmax(0,1fr)}.acts .btn{flex:1 1 100%}header .in{gap:12px}.logo{font-size:16px}}
@@ -188,7 +188,7 @@ footer{background:#0d1230;color:#fff;padding:40px max(5vw,16px)}footer .in{displ
 <details><summary>Сколько времени это займёт?</summary><p>Встреча на час раз в неделю. Чат, малые группы и random coffee добавляй по своим силам.</p></details>
 <details><summary>Нужно ли уметь программировать?</summary><p>Нет. Достаточно любопытства и одного живого дела, которое хочется сдвинуть. Всё техническое объясняем простыми словами.</p></details>
 </div></div></section></main>
-<footer><div class="in"><span class="logo">клуб мацкевича</span><span>что чувствуешь?)</span><a href="#season">Сезон</a><a href="#price">Цена</a><a href="https://t.me/Matskevich">Telegram Димы</a></div></footer>
+<footer><div class="in"><span class="logo">love brain robots<small>клуб Димы Мацкевича</small></span><span>что чувствуешь?)</span><a href="#season">Сезон</a><a href="#price">Цена</a><a href="https://t.me/Matskevich">Telegram Димы</a></div></footer>
 <script>{
 document.getElementById('wave').innerHTML=[30,55,80,45,95,60,35,70,100,50,75,40,60,90,45,65,30,50].map(h=>`<i style="height:${h}%"></i>`).join('');
 }</script>
